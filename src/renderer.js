@@ -1,0 +1,1 @@
+console.log('Pixelvale Launcher renderer loaded');

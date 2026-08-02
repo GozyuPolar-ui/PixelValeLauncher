@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.pixel-border {
+  box-shadow: 2px 2px 0 0 #994032;
+  transition: all 0.1s ease;
+}
+.pixel-border:active {
+  box-shadow: 0 0 0 0 #994032;
+  transform: translate(2px, 2px);
+}
+
+.game-card-active {
+  outline: 3px solid #994032;
+  outline-offset: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #dcc0bc;
+  border-radius: 10px;
+}
